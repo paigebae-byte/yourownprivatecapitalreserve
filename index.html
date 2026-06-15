@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Resources — Paige Bae | The Continuum Group</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+  :root {
+    --navy: #1A2B5F;
+    --navy-deep: #0F1B3D;
+    --gold: #C9A84C;
+    --gold-light: #E8C96A;
+    --cream: #FAF8F3;
+    --warm-white: #FFFFFF;
+    --text-dark: #1A1A2E;
+    --text-muted: #5A6080;
+    --border: rgba(201, 168, 76, 0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: var(--navy-deep);
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo-mark {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--gold);
+    font-size: 1.1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .logo-sub {
+    color: rgba(255,255,255,0.5);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, #2A3F7F 100%);
+    padding: 80px 40px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.12);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; left: -60px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.08);
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    border: 1px solid rgba(201,168,76,0.4);
+    padding: 6px 18px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.2;
+    max-width: 700px;
+    margin: 0 auto 20px;
+  }
+
+  .hero h1 span {
+    color: var(--gold);
+  }
+
+  .hero-subtitle {
+    color: rgba(255,255,255,0.65);
+    font-size: 1.05rem;
+    max-width: 520px;
+    margin: 0 auto 40px;
+    font-weight: 300;
+  }
+
+  .divider-gold {
+    width: 48px;
+    height: 2px;
+    background: var(--gold);
+    margin: 0 auto 40px;
+  }
+
+  /* ── PRESENTER CARD ── */
+  .presenter-strip {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 8px;
+    padding: 20px 30px;
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-align: left;
+  }
+
+  .presenter-avatar {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold) 0%, #A07830 100%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--navy-deep);
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .presenter-name {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .presenter-title {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.8rem;
+    margin-top: 2px;
+  }
+
+  /* ── SUMMARY SECTION ── */
+  .section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 72px 40px;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+  }
+
+  .section h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 18px;
+    line-height: 1.25;
+  }
+
+  .section-intro {
+    color: var(--text-muted);
+    font-size: 1rem;
+    max-width: 620px;
+    margin-bottom: 48px;
+    font-weight: 400;
+  }
+
+  /* ── KEY INSIGHTS ── */
+  .insights-block {
+    background: var(--navy-deep);
+    border-radius: 10px;
+    padding: 40px 44px;
+    margin-bottom: 0;
+  }
+
+  .insights-block .section-label { color: var(--gold); }
+  .insights-block h3 {
+    font-family: 'Playfair Display', serif;
+    color: #FFFFFF;
+    font-size: 1.35rem;
+    margin-bottom: 28px;
+  }
+
+  .insight-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .insight-list li {
+    display: flex;
+    gap: 14px;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .insight-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+    margin-top: 8px;
+  }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    border: none;
+    border-top: 1px solid rgba(26,43,95,0.1);
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  /* ── RESOURCES SECTION ── */
+  .resources-section {
+    background: var(--navy);
+    padding: 72px 40px;
+  }
+
+  .resources-inner {
+    max-width: 860px;
+    margin: 0 auto;
+  }
+
+  .resources-section .section-label { color: var(--gold-light); }
+  .resources-section h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    color: #FFFFFF;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .resources-section .section-intro {
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 40px;
+  }
+
+  .resource-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .resource-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 10px;
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .resource-icon {
+    width: 44px; height: 44px;
+    background: rgba(201,168,76,0.15);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .resource-icon svg {
+    width: 22px; height: 22px;
+    fill: var(--gold);
+  }
+
+  .resource-tag {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .resource-title {
+    font-family: 'Playfair Display', serif;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+
+  .resource-desc {
+    color: rgba(255,255,255,0.55);
+    font-size: 0.82rem;
+    line-height: 1.6;
+    flex: 1;
+    margin-bottom: 24px;
+  }
+
+  .btn-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 12px 20px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    text-transform: uppercase;
+  }
+
+  .btn-download:hover {
+    background: var(--gold);
+    color: var(--navy-deep);
+  }
+
+  .btn-download svg {
+    width: 14px; height: 14px;
+    fill: currentColor;
+  }
+
+  /* ── CTA SECTION ── */
+  .cta-section {
+    padding: 80px 40px;
+    text-align: center;
+    background: var(--cream);
+  }
+
+  .cta-inner {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .cta-section .section-label { color: var(--gold); }
+
+  .cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(1.6rem, 3.5vw, 2.1rem);
+    margin-bottom: 16px;
+    line-height: 1.25;
+  }
+
+  .cta-section p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    max-width: 460px;
+    margin: 0 auto 36px;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--navy);
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 18px 36px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    text-transform: uppercase;
+    border: 1px solid var(--navy);
+  }
+
+  .btn-primary:hover {
+    background: var(--navy-deep);
+    border-color: var(--navy-deep);
+  }
+
+  .cta-note {
+    margin-top: 18px;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-deep);
+    padding: 32px 40px;
+    text-align: center;
+  }
+
+  .footer-name {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+
+  .footer-contact {
+    color: rgba(255,255,255,0.4);
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+  }
+
+  .footer-contact a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 600px) {
+    .site-header { padding: 18px 24px; }
+    .hero { padding: 60px 24px 50px; }
+    .section { padding: 56px 24px; }
+    .resources-section { padding: 56px 24px; }
+    .cta-section { padding: 60px 24px; }
+    footer { padding: 28px 24px; }
+    .insights-block { padding: 30px 24px; }
+    .presenter-strip { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div>
+    <div class="logo-mark">Paige Bae</div>
+    <div class="logo-sub">The Continuum Group &nbsp;·&nbsp; 206-535-0799</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Wealth Mastermind · June 2026</div>
+  <h1>What the Wealthy<br><span>Actually</span> Do Differently</h1>
+  <p class="hero-subtitle">The frameworks, books, and strategies from today's session — yours to keep.</p>
+  <div class="divider-gold"></div>
+  <div class="presenter-strip">
+    <div class="presenter-avatar">PB</div>
+    <div>
+      <div class="presenter-name">Paige Bae</div>
+      <div class="presenter-title">Wealth Strategist &amp; Life Insurance Broker · Greater Seattle Area</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE COVERED -->
+<section class="section">
+  <div class="section-label">From Today's Presentation</div>
+  <h2>Your Own Private Capital Reserve</h2>
+  <p class="section-intro">How to build capital you control instead of parking cash at the bank, then asking the bank to borrow it back. Here's exactly what was covered today.</p>
+
+  <div class="insights-block">
+    <div class="section-label">Key Takeaways</div>
+    <h3>Three things you walked away with today</h3>
+    <ul class="insight-list">
+      <li><span class="insight-dot"></span><strong style="color:#E8C96A;">Strategic Deployment — Put Your Idle Cash to Work.</strong> Parking capital in a savings or money market account while paying 8–12%+ to borrow for deals means you're losing on both ends. There's an alternative way to manage and grow your cash, minimize taxes, and keep idle money working without sacrificing liquidity or control.</li>
+      <li><span class="insight-dot"></span><strong style="color:#E8C96A;">What Banks and Corporations Already Know.</strong> The largest institutions in the country hold over $200 billion inside permanent life insurance It shows up on their balance sheets as BOLI and COLI. They use it as a tax-advantaged capital reserve: money that grows, can be borrowed against, and doesn't sit idle. This isn't an insurance strategy. It's a capital strategy and you can run the same play.</li>
+      <li><span class="insight-dot"></span><strong style="color:#E8C96A;">Two Vehicles — One Strategy.</strong> Whole Life acts like your checking account: fixed premiums, guaranteed contractual growth, and historically 5–7% dividends independent of the market. Fund it for ~7 years and it can be paid up. Indexed Universal Life acts like your savings account: growth tied to a market index with a zero floor — no losses, with upside participation. Both let you borrow against your cash value without withdrawing it, so your balance keeps compounding while your capital is deployed. The right vehicle depends on your income, timeline, and how you want to use the capital.</li>
+    </ul>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- FREE RESOURCES -->
+<section class="resources-section">
+  <div class="resources-inner">
+    <div class="section-label">Free Downloads</div>
+    <h2>Continue Your Education</h2>
+    <p class="section-intro">Two books every serious wealth-builder should read. Compliments of Paige.</p>
+
+    <div class="resource-cards">
+
+      <!-- BOOK 1 -->
+      <div class="resource-card">
+        <div class="resource-icon">
+          <svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 2v16h12V4H6zm2 3h8v2H8V7zm0 4h8v2H8v-2zm0 4h5v2H8v-2z"/></svg>
+        </div>
+        <div class="resource-tag">Book · Jake Thompson</div>
+        <div class="resource-title">Money. Wealth. Life Insurance.</div>
+        <div class="resource-desc">How the wealthy use life insurance as a tax-free savings vehicle — with no IRS limits, no market exposure, and no income restrictions. The strategy banks and corporations use every year.</div>
+        <!-- REPLACE HREF BELOW WITH YOUR HOSTED PDF LINK -->
+        <a href="https://drive.google.com/file/d/1tucCZ4WCLJJIIX64VBFA_rp1ewdK2xsC/view?usp=sharing" class="btn-download" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          Download Free PDF
+        </a>
+      </div>
+
+      <!-- BOOK 2 -->
+      <div class="resource-card">
+        <div class="resource-icon">
+          <svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 2v16h12V4H6zm2 3h8v2H8V7zm0 4h8v2H8v-2zm0 4h5v2H8v-2z"/></svg>
+        </div>
+        <div class="resource-tag">Book · Garrett Gunderson</div>
+        <div class="resource-title">What Would the Rockefellers Do?</div>
+        <div class="resource-desc">How the wealthiest families in history structured their money and how you can use the same family bank concept today to build multi-generational wealth that doesn't erode at transfer.</div>
+        <!-- REPLACE HREF BELOW WITH YOUR HOSTED PDF LINK -->
+        <a href="https://drive.google.com/file/d/15MC2TKzjQJMhTqewsYyNPhUE5OQ8m_Yp/view?usp=sharing" class="btn-download" target="_blank">
+          <svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+          Download Free PDF
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <div class="section-label">Next Step</div>
+    <h2>See How the Framework Applies to Your Situation</h2>
+    <p>A 30-minute strategy call no obligation, no pitch. We look at your current capital structure and show you exactly how this strategy applies to your situation.</p>
+    <!-- REPLACE HREF BELOW WITH YOUR CALENDLY LINK -->
+    <a href="https://calendly.com/paige-thecontinuumgrp/30min" class="btn-primary" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+      Schedule Your Strategy Call
+    </a>
+    <p class="cta-note">paige@thecontinuumgrp.com</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Paige Bae · The Continuum Group</div>
+  <div class="footer-contact">
+    <a href="mailto:paige@thecontinuumgrp.com">paige@thecontinuumgrp.com</a> &nbsp;·&nbsp; <a href="tel:2065350799">206-535-0799</a>
+  </div>
+</footer>
+
+</body>
+</html>
